@@ -8,7 +8,7 @@ import tables
 DEBUG = False
 
 app = Flask(__name__)
-app.config.from_object(__name__)
+app.config.from_prefixed_env()
 
 
 def get_save_vs_magic(level):
